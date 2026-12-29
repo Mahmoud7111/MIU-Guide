@@ -2,6 +2,7 @@ import React from 'react';
 import { NavLink } from 'react-router-dom';
 import { SIDEBAR_LINKS } from '@/lib/constants';
 import { useAuth } from '@/context/AuthContext';
+import Logo from '@/components/ui/Logo';
 import styles from './Sidebar.module.css';
 
 /**
@@ -22,7 +23,7 @@ export const Sidebar = ({ isOpen, collapsed, setCollapsed, onClose }) => {
       style={{ width: collapsed ? 68 : 260 }}
     >
       <div className={styles.header}>
-        <img src="/MIU.png" alt="MIU Logo" className={styles.sidebarLogo} />
+        <Logo className={styles.sidebarLogo} />
       </div>
 
       {/* Middle: Links */}

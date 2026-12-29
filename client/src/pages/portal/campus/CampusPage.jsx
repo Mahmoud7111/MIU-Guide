@@ -7,6 +7,7 @@ import {
 } from 'react-icons/fi';
 import { MdOutlineRoomPreferences, MdMeetingRoom } from 'react-icons/md';
 import CampusMap3D from '@/components/ui/CampusMap3D';
+import Logo from '@/components/ui/Logo';
 import { buildings, facilities, restaurants, professors } from '@/data/campusBuildings';
 import styles from './CampusPage.module.css';
 
@@ -178,7 +179,7 @@ const CampusExplorer = () => {
         </button>
         <div className={styles.sidebarHeader}>
           <div className={styles.brandGroup}>
-            <img src="/MIU.png" alt="MIU" style={{ width: '44px' }} />
+            <Logo alt="MIU" style={{ width: '44px' }} />
             <div>
               <h2 className={styles.brandTitle}>MIU Campus</h2>
               <span className={styles.brandSubtitle}>Student Explorer</span>

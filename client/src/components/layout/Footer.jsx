@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { staggerContainer, staggerItem } from '@/lib/motion/variants';
 import { Link } from 'react-router-dom';
 import { ROUTES } from '@/lib/constants';
+import Logo from '@/components/ui/Logo';
 import styles from './Footer.module.css';
 
 /**
@@ -25,7 +26,7 @@ export const Footer = () => {
           {/* Col 1: Logo & Social */}
           <motion.div variants={staggerItem} className={styles.column}>
             <div className={styles.logo}>
-              <img src="/MIU.png" alt="MIU Logo" className={styles.footerLogo} />
+              <Logo onDark className={styles.footerLogo} />
             </div>
             <p className={styles.tagline}>
               Leading the future through academic excellence and innovative thinking.

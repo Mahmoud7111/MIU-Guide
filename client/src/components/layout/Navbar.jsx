@@ -8,6 +8,7 @@ import { useTheme } from '@/context/ThemeContext';
 import { NAV_LINKS, ROUTES } from '@/lib/constants';
 import { FACULTIES } from '@/data/faculties';
 import Button from '@/components/ui/Button';
+import Logo from '@/components/ui/Logo';
 import styles from './Navbar.module.css';
 
 /**
@@ -184,7 +185,7 @@ export const Navbar = () => {
       <div className={styles.container}>
         {/* Logo */}
         <Link to={ROUTES.HOME} className={styles.logo}>
-          <img src="/MIU.png" alt="MIU Logo" className={styles.logoImage} />
+          <Logo className={styles.logoImage} />
         </Link>
 
         <div className={styles.navGroups}>

@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '@/context/AuthContext';
 import { ROUTES } from '@/lib/constants';
+import Logo from '@/components/ui/Logo';
 import styles from './LoginPage.module.css';
 
 // Using the university background image
@@ -66,7 +67,7 @@ export default function LoginPage() {
       <div className={styles.rightSide}>
         <div className={styles.topNav}>
           <Link to={ROUTES.HOME}>
-            <img src="/MIU.png" alt="MIU Logo" className={styles.logoImage} />
+            <Logo className={styles.logoImage} />
           </Link>
           <div className={styles.helpIcon}>ⓘ</div>
         </div>

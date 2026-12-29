@@ -1,6 +1,7 @@
 import { useCallback } from 'react';
 import { useFetch } from '@/hooks/useFetch';
-import { getTodaySchedule, getUpcomingExams, getSchedule } from '@/services/scheduleService';
+import { getTodaySchedule, getUpcomingExams } from '@/services/scheduleService';
+import { getAttendanceCourses } from '@/services/attendanceService';
 import { calculateCurrentGPA, getEarnedCredits, getTotalCredits, getRemainingCredits } from '@/lib/gpaUtils';
 import { getOverallAttendance, getAttendanceStatus, getAtRiskCourses } from '@/lib/attendanceUtils';
 import { 
@@ -19,8 +20,6 @@ import { getSemesterProgress, getWeeksRemaining, getToday, formatDate } from '@/
  */
 export const useDashboardData = () => {
   const fetchFn = useCallback(async () => {
-    const allCourses = getSchedule();
-    
     // Mock completed courses with grades
     const mockCompletedCourses = [
       { name: 'Data Structures', code: 'CS301', credits: 3, grade: 'A' },
@@ -32,16 +31,10 @@ export const useDashboardData = () => {
     const earnedCredits = getEarnedCredits(mockCompletedCourses);
     const remainingCredits = getRemainingCredits(earnedCredits);
     
-    // Mock attendance data
-    const mockAttendanceCourses = allCourses.map(c => ({
-      name: c.courseName,
-      code: c.courseCode,
-      attended: Math.floor(Math.random() * 5) + 20,
-      total: 25
-    }));
-    
-    const overallAttendance = getOverallAttendance(mockAttendanceCourses);
-    const atRiskCourses = getAtRiskCourses(mockAttendanceCourses).length;
+    // Same records as the Attendance page, so both always agree
+    const attendanceCourses = getAttendanceCourses();
+    const overallAttendance = getOverallAttendance(attendanceCourses);
+    const atRiskCourses = getAtRiskCourses(attendanceCourses).length;
 
     // Semester dates
     const semesterStart = '2026-02-15';
