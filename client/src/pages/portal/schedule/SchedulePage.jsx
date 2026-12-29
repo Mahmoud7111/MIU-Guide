@@ -43,18 +43,11 @@ const SchedulePage = () => {
 
   const weekRange = getWeekRange(weekBaseDate);
   const weekDays = getWeekDays(weekBaseDate);
-  const miuDays = [
-    weekDays[6],
-    weekDays[0],
-    weekDays[1],
-    weekDays[2],
-    weekDays[3],
-  ];
   const dayNames = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday'];
 
   const dayEntries = dayNames.map((name, idx) => ({
     name,
-    date: miuDays[idx],
+    date: weekDays[idx],
   }));
 
   const coursesByDay = dayNames.reduce((map, day) => {

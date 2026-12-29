@@ -282,7 +282,7 @@ export const getUpcomingEvents = (limit = 5) =>
 
 /**
  * Returns all events in the week that contains the given date.
- * Uses `getWeekDays()` from dateUtils (Mon–Sun range).
+ * Uses `getWeekDays()` from dateUtils (Sun–Sat range).
  *
  * @param {Date|string|number} date
  * @returns {Array<Object>}
@@ -328,9 +328,8 @@ export const getCalendarMonth = (year, month) => {
   const firstDay = new Date(year, month, 1);
   const monthEvents = getEventsByMonth(year, month);
 
-  // Day-of-week of the 1st (shift so Monday = 0, Sunday = 6)
-  let startOffset = firstDay.getDay() - 1;
-  if (startOffset < 0) startOffset = 6; // Sunday → 6
+  // Day-of-week of the 1st (0 = Sunday), so every row runs Sun → Sat
+  const startOffset = firstDay.getDay();
 
   // Fill cells: prev-month padding → current month → next-month padding
   const days = [];

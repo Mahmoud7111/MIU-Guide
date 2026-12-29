@@ -134,24 +134,21 @@ export const isSameDay = (date1, date2) => {
 // ─── Week Helpers (SchedulePage – WeekGrid) ──────────────────────────
 
 /**
- * Returns an array of 7 Date objects (Mon → Sun) for the week
- * that contains the given date.
+ * Returns an array of 7 Date objects (Sun → Sat) for the week
+ * that contains the given date. MIU weeks start on Sunday.
  * @param {Date|string|number} date
  * @returns {Date[]}
  */
 export const getWeekDays = (date) => {
   const d = toDate(date);
-  const day = d.getDay(); // 0 = Sun … 6 = Sat
-  // Offset so Monday = 0.  Sunday (0) becomes 6.
-  const mondayOffset = day === 0 ? -6 : 1 - day;
-  const monday = new Date(d);
-  monday.setDate(d.getDate() + mondayOffset);
-  monday.setHours(0, 0, 0, 0);
+  const sunday = new Date(d);
+  sunday.setDate(d.getDate() - d.getDay()); // getDay(): 0 = Sun … 6 = Sat
+  sunday.setHours(0, 0, 0, 0);
 
   const days = [];
   for (let i = 0; i < 7; i++) {
-    const current = new Date(monday);
-    current.setDate(monday.getDate() + i);
+    const current = new Date(sunday);
+    current.setDate(sunday.getDate() + i);
     days.push(current);
   }
   return days;
@@ -165,38 +162,38 @@ export const getWeekDays = (date) => {
  */
 export const getWeekRange = (date) => {
   const days = getWeekDays(date);
-  const mon = days[0];
-  const sun = days[6];
+  const start = days[0];
+  const end = days[6];
 
-  const startMonth = MONTH_NAMES_SHORT[mon.getMonth()];
-  const endMonth = MONTH_NAMES_SHORT[sun.getMonth()];
+  const startMonth = MONTH_NAMES_SHORT[start.getMonth()];
+  const endMonth = MONTH_NAMES_SHORT[end.getMonth()];
 
   // Same month → "Apr 28 – 30, 2026"
-  if (mon.getMonth() === sun.getMonth() && mon.getFullYear() === sun.getFullYear()) {
-    return `${startMonth} ${mon.getDate()} – ${sun.getDate()}, ${sun.getFullYear()}`;
+  if (start.getMonth() === end.getMonth() && start.getFullYear() === end.getFullYear()) {
+    return `${startMonth} ${start.getDate()} – ${end.getDate()}, ${end.getFullYear()}`;
   }
 
   // Different month, same year → "Apr 28 – May 4, 2026"
-  if (mon.getFullYear() === sun.getFullYear()) {
-    return `${startMonth} ${mon.getDate()} – ${endMonth} ${sun.getDate()}, ${sun.getFullYear()}`;
+  if (start.getFullYear() === end.getFullYear()) {
+    return `${startMonth} ${start.getDate()} – ${endMonth} ${end.getDate()}, ${end.getFullYear()}`;
   }
 
   // Different year → "Dec 29, 2025 – Jan 4, 2026"
-  return `${startMonth} ${mon.getDate()}, ${mon.getFullYear()} – ${endMonth} ${sun.getDate()}, ${sun.getFullYear()}`;
+  return `${startMonth} ${start.getDate()}, ${start.getFullYear()} – ${endMonth} ${end.getDate()}, ${end.getFullYear()}`;
 };
 
 /**
- * Returns true if the given date falls within the current week (Mon–Sun).
+ * Returns true if the given date falls within the current week (Sun–Sat).
  * @param {Date|string|number} date
  * @returns {boolean}
  */
 export const isCurrentWeek = (date) => {
   const thisWeek = getWeekDays(new Date());
-  const monday = startOfDay(thisWeek[0]);
-  const sunday = startOfDay(thisWeek[6]);
-  sunday.setHours(23, 59, 59, 999);
+  const weekStart = startOfDay(thisWeek[0]);
+  const weekEnd = startOfDay(thisWeek[6]);
+  weekEnd.setHours(23, 59, 59, 999);
   const d = toDate(date);
-  return d >= monday && d <= sunday;
+  return d >= weekStart && d <= weekEnd;
 };
 
 // ─── Month Helpers (CalendarPage – MonthView) ────────────────────────

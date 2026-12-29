@@ -8,9 +8,7 @@ import styles from '../CalendarPage.module.css';
  * MonthGrid — 7×6 calendar grid for month view.
  */
 const MonthGrid = ({ days, selectedDate, onSelectDate, direction }) => {
-  const headerWeek = getWeekDays(new Date());
-  const headerDates = [headerWeek[6], ...headerWeek.slice(0, 6)];
-  const headerLabels = headerDates.map((d) =>
+  const headerLabels = getWeekDays(new Date()).map((d) =>
     d.toLocaleDateString('en-US', { weekday: 'short' }),
   );
 

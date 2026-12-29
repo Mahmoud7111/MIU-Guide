@@ -52,16 +52,7 @@ const CalendarPage = () => {
   const monthSummary = useMemo(() => getMonthSummary(year, month), [year, month]);
   const upcomingEvents = useMemo(() => getUpcomingEvents(5), []);
 
-  const monthDays = useMemo(() => {
-    const reordered = [];
-    for (let i = 0; i < monthData.days.length; i += 7) {
-      const week = monthData.days.slice(i, i + 7);
-      if (week.length === 7) {
-        reordered.push(week[6], ...week.slice(0, 6));
-      }
-    }
-    return reordered;
-  }, [monthData.days]);
+  const monthDays = monthData.days;
 
   const filteredMonthDays = useMemo(() => {
     if (filter === 'All') return monthDays;
