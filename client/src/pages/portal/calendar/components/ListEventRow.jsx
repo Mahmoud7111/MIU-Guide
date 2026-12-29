@@ -1,5 +1,6 @@
 import Badge from '@/components/ui/Badge';
-import { formatDateShort, formatTime } from '@/lib/dateUtils';
+import { formatDateShort } from '@/lib/dateUtils';
+import { getEventTimeLabel } from '@/services/eventService';
 import styles from '../CalendarPage.module.css';
 
 /**
@@ -7,7 +8,7 @@ import styles from '../CalendarPage.module.css';
  */
 const ListEventRow = ({ event, onClick }) => {
   const typeLabel = event.type[0].toUpperCase() + event.type.slice(1);
-  const timeLabel = event.allDay ? 'All Day' : formatTime(new Date(event.date));
+  const timeLabel = getEventTimeLabel(event);
   const colorMap = {
     academic: 'var(--color-primary)',
     holiday: 'var(--color-success)',

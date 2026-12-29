@@ -33,16 +33,19 @@ const WeekGrid = ({
       transition={{ duration: 0.3 }}
     >
       <div className={styles.timeAxis}>
-        {slots.map((minutes) => {
-          const hour = Math.floor(minutes / 60);
-          const min = minutes % 60;
-          const label = `${hour}:${min.toString().padStart(2, '0')}`;
-          return (
-            <div key={label} className={styles.timeLabel}>
-              {label}
-            </div>
-          );
-        })}
+        <div className={styles.timeAxisHeader} />
+        <div>
+          {slots.map((minutes) => {
+            const hour = Math.floor(minutes / 60);
+            const min = minutes % 60;
+            const label = `${hour}:${min.toString().padStart(2, '0')}`;
+            return (
+              <div key={label} className={styles.timeLabel}>
+                {label}
+              </div>
+            );
+          })}
+        </div>
       </div>
 
       {dayEntries.map((day) => (

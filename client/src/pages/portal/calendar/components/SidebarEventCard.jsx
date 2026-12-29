@@ -1,6 +1,6 @@
 import Card from '@/components/ui/Card';
 import Badge from '@/components/ui/Badge';
-import { formatTime } from '@/lib/dateUtils';
+import { getEventTimeLabel } from '@/services/eventService';
 import { truncate } from '@/lib/formatters';
 import styles from '../CalendarPage.module.css';
 
@@ -9,7 +9,7 @@ import styles from '../CalendarPage.module.css';
  */
 const SidebarEventCard = ({ event, onClick }) => {
   const typeLabel = event.type[0].toUpperCase() + event.type.slice(1);
-  const timeLabel = formatTime(new Date(event.date));
+  const timeLabel = getEventTimeLabel(event);
   const colorMap = {
     academic: 'var(--color-primary)',
     holiday: 'var(--color-success)',
@@ -35,7 +35,7 @@ const SidebarEventCard = ({ event, onClick }) => {
         <div className={styles.sidebarEventMeta}>
           <Badge variant="default" size="sm">{typeLabel}</Badge>
           {event.allDay ? (
-            <Badge variant="default" size="sm">All Day</Badge>
+            <Badge variant="default" size="sm">{timeLabel}</Badge>
           ) : (
             <span>{timeLabel}</span>
           )}

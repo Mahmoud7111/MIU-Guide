@@ -1,7 +1,8 @@
 import Modal from '@/components/ui/Modal';
 import Button from '@/components/ui/Button';
 import Badge from '@/components/ui/Badge';
-import { formatDate, formatTime } from '@/lib/dateUtils';
+import { formatDate } from '@/lib/dateUtils';
+import { getEventTimeLabel } from '@/services/eventService';
 import styles from '../CalendarPage.module.css';
 
 /**
@@ -14,7 +15,7 @@ const EventDetailModal = ({ event, onClose, onAddToCalendar, onShare }) => {
   const startDate = formatDate(event.date);
   const endDate = event.endDate ? formatDate(event.endDate) : null;
   const showRange = endDate && endDate !== startDate;
-  const timeLabel = event.allDay ? 'All Day' : formatTime(new Date(event.date));
+  const timeLabel = getEventTimeLabel(event);
   const colorMap = {
     academic: 'var(--color-primary)',
     holiday: 'var(--color-success)',

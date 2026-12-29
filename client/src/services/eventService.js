@@ -14,6 +14,7 @@ import {
   isSameDay,
   isUpcoming,
   getWeekDays,
+  formatTime,
   getMonthDays,
   getMonthName,
 } from '../lib/dateUtils';
@@ -220,6 +221,19 @@ const eventOverlapsMonth = (event, year, month) => {
   const evEnd = event.endDate ? toDate(event.endDate) : evStart;
 
   return evStart <= monthEnd && evEnd >= monthStart;
+};
+
+/**
+ * Returns the time text to show for an event.
+ * A date without a time ("2026-05-10") must not be formatted as one: it
+ * parses as midnight UTC and would show as 03:00 AM in Cairo.
+ *
+ * @param {Object} event
+ * @returns {string} "All Day", a time such as "10:00 AM", or "Time TBA"
+ */
+export const getEventTimeLabel = (event) => {
+  if (event.allDay) return 'All Day';
+  return event.date.includes('T') ? formatTime(event.date) : 'Time TBA';
 };
 
 // ─── Core Event Functions ────────────────────────────────────────────
