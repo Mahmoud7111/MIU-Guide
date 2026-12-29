@@ -121,8 +121,8 @@ export const formatAbsences = (attended, total) => {
 export const formatAttendanceColor = (percent) => {
   if (percent == null) return '--danger-text';
   const p = Number(percent);
-  if (p >= 85) return '--color-success';
-  if (p >= 75) return '--color-warning';
+  if (p >= 85) return '--success-text';
+  if (p >= 75) return '--warning-text';
   return '--danger-text';
 };
 

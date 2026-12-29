@@ -252,6 +252,7 @@ export const Navbar = () => {
             <motion.aside
               ref={menuRef}
               className={styles.drawer}
+              data-surface="dark"
               initial={{ y: '-100%' }}
               animate={{ y: 0 }}
               exit={{ y: '-100%' }}

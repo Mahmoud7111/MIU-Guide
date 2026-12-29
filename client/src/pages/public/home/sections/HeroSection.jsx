@@ -14,7 +14,7 @@ import styles from './HeroSection.module.css';
 const HeroSection = () => {
 
   return (
-    <section className={styles.hero}>
+    <section className={styles.hero} data-surface="dark">
       {/* Background Video */}
       <div className={styles.videoWrapper}>
         <video 

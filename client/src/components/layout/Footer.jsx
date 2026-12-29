@@ -14,7 +14,7 @@ export const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className={styles.footer}>
+    <footer className={styles.footer} data-surface="dark">
       <div className="container">
         <motion.div 
           className={styles.grid}

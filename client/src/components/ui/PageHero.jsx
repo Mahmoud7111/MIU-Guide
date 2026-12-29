@@ -22,6 +22,7 @@ export const PageHero = ({
 }) => {
   return (
     <section 
+      data-surface="dark"
       className={`
         ${styles.hero} 
         ${styles[size]} 

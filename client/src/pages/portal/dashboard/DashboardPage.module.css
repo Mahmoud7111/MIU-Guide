@@ -154,7 +154,7 @@
 
 .statusupcoming {
   background-color: color-mix(in srgb, var(--color-warning) 15%, transparent);
-  color: var(--color-warning);
+  color: var(--warning-text);
 }
 
 .statusdone {
@@ -269,7 +269,7 @@
 
 .badgemidterm {
   background-color: color-mix(in srgb, var(--color-warning) 15%, transparent);
-  color: var(--color-warning);
+  color: var(--warning-text);
 }
 
 .badgefinal {
@@ -294,7 +294,7 @@
 
 .countdownLow {
   background-color: color-mix(in srgb, var(--color-success) 15%, transparent);
-  color: var(--color-success);
+  color: var(--success-text);
 }
 
 .countdownMedium {
@@ -304,7 +304,7 @@
 
 .countdownHigh {
   background-color: color-mix(in srgb, var(--color-warning) 15%, transparent);
-  color: var(--color-warning);
+  color: var(--warning-text);
 }
 
 .countdownCritical {

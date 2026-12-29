@@ -17,7 +17,11 @@ export const TagBadge = ({
 }) => {
   // Deterministic color generation if none provided
   const tagStyles = useMemo(() => {
-    if (color) return { '--tag-color': color };
+    // MIU red is already dark enough to read on a light tint
+    const toStyle = (c) =>
+      c === '#8B0000' ? { '--tag-color': c, '--tag-shade': '0%' } : { '--tag-color': c };
+
+    if (color) return toStyle(color);
     
     const colors = [
       '#EF4444', '#F59E0B', '#10B981', '#3B82F6', 
@@ -30,7 +34,7 @@ export const TagBadge = ({
     }
     const index = Math.abs(hash) % colors.length;
     
-    return { '--tag-color': colors[index] };
+    return toStyle(colors[index]);
   }, [label, color]);
 
   return (

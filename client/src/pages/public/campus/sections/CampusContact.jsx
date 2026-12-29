@@ -60,7 +60,7 @@ const CampusContact = () => {
           viewport={{ once: true }}
         >
           {contactCards.map((card) => (
-            <motion.div key={card.label} className={styles.contactCard} variants={staggerItem}>
+            <motion.div key={card.label} className={styles.contactCard} data-surface="dark" variants={staggerItem}>
               <card.icon className={styles.contactIcon} aria-hidden="true" />
               <span className={styles.contactLabel}>{card.label}</span>
               <span className={styles.contactValue}>{card.value}</span>

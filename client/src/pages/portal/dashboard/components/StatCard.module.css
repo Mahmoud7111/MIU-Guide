@@ -92,7 +92,7 @@
 
 .trendUp {
   font-size: var(--text-xs);
-  color: var(--color-success);
+  color: var(--success-text);
   font-weight: 600;
 }
 
@@ -111,7 +111,7 @@
 .warning {
   margin: 0;
   font-size: var(--text-xs);
-  color: var(--color-warning);
+  color: var(--warning-text);
   font-weight: 600;
 }
 

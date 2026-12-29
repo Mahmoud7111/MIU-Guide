@@ -8,7 +8,7 @@ import styles from './CampusPreview.module.css';
 
 const CampusPreview = () => {
   return (
-    <section className={styles.section} id="campus-3d">
+    <section className={styles.section} id="campus-3d" data-surface="dark">
       <div className={styles.container}>
         {/* Part 1: Section Header */}
         <motion.header 

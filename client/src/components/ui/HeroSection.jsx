@@ -21,6 +21,7 @@ const HeroSection = ({
   return (
     <section 
       className={styles.heroSection} 
+      data-surface="dark"
       style={{ height }}
     >
       <div 

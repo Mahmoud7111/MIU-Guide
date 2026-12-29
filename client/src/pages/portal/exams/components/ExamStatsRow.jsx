@@ -20,7 +20,7 @@ const ExamStatsRow = ({ total, upcomingCount, thisWeekCount, nextLabel, nextExam
         <div style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)', marginBottom: 'var(--space-1)' }}>
           Upcoming
         </div>
-        <div style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: upcomingCount > 2 ? 'var(--color-warning)' : 'inherit' }}>
+        <div style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: upcomingCount > 2 ? 'var(--warning-text)' : 'inherit' }}>
           {upcomingCount}
         </div>
       </div>
@@ -29,7 +29,7 @@ const ExamStatsRow = ({ total, upcomingCount, thisWeekCount, nextLabel, nextExam
         <div style={{ color: 'var(--color-text-muted)', fontSize: 'var(--text-sm)', marginBottom: 'var(--space-1)' }}>
           This Week
         </div>
-        <div style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: thisWeekCount > 2 ? 'var(--color-warning)' : 'inherit' }}>
+        <div style={{ fontSize: 'var(--text-3xl)', fontWeight: 700, color: thisWeekCount > 2 ? 'var(--warning-text)' : 'inherit' }}>
           {thisWeekCount}
         </div>
       </div>

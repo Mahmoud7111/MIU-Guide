@@ -33,12 +33,12 @@
 
 .success {
   background-color: color-mix(in srgb, var(--color-success), transparent 90%);
-  color: var(--color-success);
+  color: var(--success-text);
 }
 
 .warning {
   background-color: color-mix(in srgb, var(--color-warning), transparent 90%);
-  color: var(--color-warning);
+  color: var(--warning-text);
 }
 
 .danger {

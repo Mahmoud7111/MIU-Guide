@@ -3,9 +3,11 @@ import { useEffect, useState } from 'react';
 import Card from '@/components/ui/Card';
 import styles from './StatCard.module.css';
 
-/** Fill colors that need a lighter variant when used as text in dark mode. */
+/** Readable text variant for each fill color. */
 const TEXT_COLORS = {
   'var(--color-primary)': 'var(--brand-text)',
+  'var(--color-success)': 'var(--success-text)',
+  'var(--color-warning)': 'var(--warning-text)',
   'var(--color-danger)': 'var(--danger-text)',
 };
 

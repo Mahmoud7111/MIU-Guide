@@ -84,7 +84,7 @@ export default function Gallery() {
   }, [activeTab]);
 
   return (
-    <section className={styles.gallerySection}>
+    <section className={styles.gallerySection} data-surface="dark">
       <div className={styles.container}>
         {/* Header Section */}
         <div className={styles.sectionHeader}>

@@ -21,6 +21,7 @@ const CampusHero = () => {
   return (
     <section
       className={styles.hero}
+      data-surface="dark"
       style={{ backgroundImage: `url(${campusHeroImg})` }}
     >
       <div className={styles.overlay} />

@@ -27,7 +27,7 @@ const BuildingsPage = () => {
       className={styles.page}
     >
       {/* Page header */}
-      <section className={styles.hero}>
+      <section className={styles.hero} data-surface="dark">
         <div className={styles.heroContainer}>
           <nav className={styles.breadcrumb}>
             <Link to="/" className={styles.breadcrumbLink}>Home</Link>

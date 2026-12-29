@@ -162,7 +162,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-  color: var(--color-primary-light);
+  color: var(--brand-text);
   margin-bottom: var(--space-2);
 }
 

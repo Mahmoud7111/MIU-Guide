@@ -42,11 +42,11 @@ const GpaDisplay = ({ gpa, standing, totalCredits, highestCourse, lowestCourse }
 
   const gpaColor =
     gpa >= 3.7
-      ? 'var(--color-success)'
+      ? 'var(--success-text)'
       : gpa >= 3.0
       ? 'var(--brand-text)'
       : gpa >= 2.0
-      ? 'var(--color-warning)'
+      ? 'var(--warning-text)'
       : 'var(--danger-text)';
 
   const badgeVariant =
@@ -103,7 +103,7 @@ const GpaDisplay = ({ gpa, standing, totalCredits, highestCourse, lowestCourse }
         </div>
         <div className={styles.statItem}>
           <span className={styles.statLabel}>Highest Grade</span>
-          <span className={styles.statValue} style={{ color: 'var(--color-success)' }}>{highestCourse || '-'}</span>
+          <span className={styles.statValue} style={{ color: 'var(--success-text)' }}>{highestCourse || '-'}</span>
         </div>
         <div className={styles.statItem}>
           <span className={styles.statLabel}>Lowest Grade</span>
