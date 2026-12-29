@@ -86,7 +86,7 @@
 .itemYear {
   font-size: var(--text-sm);
   font-weight: var(--font-bold);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   letter-spacing: 0.05em;
   text-transform: uppercase;
 }

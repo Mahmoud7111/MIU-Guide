@@ -22,7 +22,7 @@
   font-family: var(--font-body);
   font-size: var(--text-sm);
   font-weight: var(--font-semi);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
@@ -82,7 +82,7 @@
 }
 
 .typeTab:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .typeTabActive {
@@ -140,7 +140,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin-top: 2px;
 }
 
@@ -167,7 +167,7 @@
 
 .cardArrowIcon {
   flex-shrink: 0;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   display: flex;
   align-items: center;
   margin-top: 2px;
@@ -189,7 +189,7 @@
   display: flex;
   align-items: center;
   gap: var(--space-2);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .detailTitle {
@@ -220,7 +220,7 @@
 
 .floorTab:hover {
   border-color: var(--brand-primary);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .floorTabActive {

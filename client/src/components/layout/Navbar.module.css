@@ -451,7 +451,7 @@
 }
 
 .drawerSubTitle:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .drawerSubLink {
@@ -543,7 +543,7 @@
   font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 800;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   text-decoration: none;
   transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
   line-height: 1.1;
@@ -561,7 +561,7 @@
 
 .drawerPortalLink:hover,
 .drawerPortalLink.active {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   transform: translateX(20px);
 }
 
@@ -599,7 +599,7 @@
     gap: var(--space-2);
     background: none;
     border: none;
-    color: var(--brand-primary);
+    color: var(--brand-text);
     font-weight: 700;
     font-size: 1rem;
     margin-bottom: var(--space-6);
@@ -613,7 +613,7 @@
 
 .detailSection h3 {
   font-size: 1.4rem;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin-bottom: var(--space-4);
   display: flex;
   align-items: center;
@@ -646,7 +646,7 @@
 }
 
 .subLink:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   transform: translateX(5px);
 }
 

@@ -31,13 +31,13 @@
   left: var(--space-4);
   font-size: 0.7rem;
   font-weight: var(--font-bold);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   pointer-events: none;
   z-index: 1;
 }
 
 .required {
-  color: var(--color-danger);
+  color: var(--danger-text);
 }
 
 .inputGroup {
@@ -92,7 +92,7 @@
 
 .errorMessage {
   font-size: var(--text-xs);
-  color: var(--color-danger);
+  color: var(--danger-text);
   margin-left: var(--space-1);
 }
 

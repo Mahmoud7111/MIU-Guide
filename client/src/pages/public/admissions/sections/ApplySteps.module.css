@@ -58,7 +58,7 @@
   height: 40px;
   border-radius: var(--radius-full);
   background-color: var(--brand-primary);
-  color: var(--color-surface);
+  color: var(--color-on-brand);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -89,7 +89,7 @@
 .stepTitle {
   font-size: var(--text-xl);
   font-family: var(--font-heading);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin-bottom: var(--space-2);
   margin-top: 0;
 }

@@ -40,7 +40,7 @@
 .universityName {
   font-family: var(--font-heading);
   font-size: var(--text-3xl);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin-bottom: var(--space-4);
   font-weight: var(--font-bold);
 }
@@ -58,7 +58,7 @@
 }
 
 .iconWrapper {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   padding: var(--space-3);
   background: rgba(139, 0, 0, 0.05);
   border-radius: var(--radius-md);
@@ -88,7 +88,7 @@
 }
 
 .detailText a:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 /* --- Form Styles --- */

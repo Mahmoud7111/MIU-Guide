@@ -64,7 +64,7 @@
 }
 
 .socialIcon:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .colTitle {

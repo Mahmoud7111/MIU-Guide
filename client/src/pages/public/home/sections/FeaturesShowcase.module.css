@@ -40,7 +40,7 @@
   font-family: 'Inter', sans-serif;
   font-size: 0.75rem; /* Slightly smaller */
   font-weight: 700;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   text-transform: uppercase;
   letter-spacing: 0.2em;
   margin-bottom: var(--space-3);
@@ -134,7 +134,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin-bottom: var(--space-1);
 }
 

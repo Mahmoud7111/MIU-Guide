@@ -9,7 +9,7 @@ const MonthSummaryBar = ({ summary, fallbackNextEvent }) => {
   const nextLabel = nextEvent ? getRelativeLabel(nextEvent.date) : 'No upcoming';
 
   const typeLabels = [
-    { key: 'academic', label: 'Academic', color: 'var(--color-primary)' },
+    { key: 'academic', label: 'Academic', color: 'var(--color-primary)', textColor: 'var(--color-on-brand)' },
     { key: 'holiday', label: 'Holidays', color: 'var(--color-success)' },
     { key: 'activity', label: 'Activities', color: 'var(--color-warning)' },
     { key: 'deadline', label: 'Deadlines', color: 'var(--color-danger)' },
@@ -26,7 +26,7 @@ const MonthSummaryBar = ({ summary, fallbackNextEvent }) => {
       {typeLabels.map((type) => (
         <div key={type.key} className={styles.summaryItem}>
           <span className={styles.summaryLabel}>{type.label}</span>
-          <span className={styles.summaryBadge} style={{ background: type.color }}>
+          <span className={styles.summaryBadge} style={{ background: type.color, color: type.textColor }}>
             {summary.byType[type.key]}
           </span>
         </div>

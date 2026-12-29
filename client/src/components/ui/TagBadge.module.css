@@ -11,6 +11,10 @@
   transition: background-color var(--transition);
 }
 
+:global([data-theme="dark"]) .tag {
+  color: color-mix(in srgb, var(--tag-color), white 50%);
+}
+
 .tag.clickable {
   cursor: pointer;
 }

@@ -31,11 +31,11 @@
 
 /* Variants */
 .primary {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .white {
-  color: var(--color-text-inverse);
+  color: var(--color-on-brand);
 }
 
 .muted {

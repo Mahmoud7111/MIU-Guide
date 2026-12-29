@@ -70,7 +70,7 @@
 
 .headingItalic, .highlight {
   font-style: italic;
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .description {

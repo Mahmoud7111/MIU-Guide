@@ -28,7 +28,7 @@
 
 .primary {
   background-color: color-mix(in srgb, var(--brand-primary), transparent 90%);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .success {
@@ -43,7 +43,7 @@
 
 .danger {
   background-color: color-mix(in srgb, var(--color-danger), transparent 90%);
-  color: var(--color-danger);
+  color: var(--danger-text);
 }
 
 .dot {

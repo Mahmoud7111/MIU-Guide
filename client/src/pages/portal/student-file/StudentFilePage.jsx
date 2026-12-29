@@ -84,17 +84,17 @@ export default function StudentFilePage() {
             <div className={styles.mainContent}>
               <div className={styles.statsGrid}>
                 <div className={styles.statCard}>
-                  <FiAward size={24} style={{ color: 'var(--color-primary)', marginBottom: '1rem' }} />
+                  <FiAward size={24} style={{ color: 'var(--brand-text)', marginBottom: '1rem' }} />
                   <span className={styles.infoLabel}>Cumulative GPA</span>
                   <h3 className={styles.studentName}>{STUDENT_INFO.gpa}</h3>
                 </div>
                 <div className={styles.statCard}>
-                  <FiBookOpen size={24} style={{ color: 'var(--color-primary)', marginBottom: '1rem' }} />
+                  <FiBookOpen size={24} style={{ color: 'var(--brand-text)', marginBottom: '1rem' }} />
                   <span className={styles.infoLabel}>Completed Credits</span>
                   <h3 className={styles.studentName}>84</h3>
                 </div>
                 <div className={styles.statCard}>
-                  <FiActivity size={24} style={{ color: 'var(--color-primary)', marginBottom: '1rem' }} />
+                  <FiActivity size={24} style={{ color: 'var(--brand-text)', marginBottom: '1rem' }} />
                   <span className={styles.infoLabel}>Active Clubs</span>
                   <h3 className={styles.studentName}>02</h3>
                 </div>
@@ -144,7 +144,7 @@ export default function StudentFilePage() {
                           <td style={{ fontFamily: 'var(--font-mono)' }}>{course.code}</td>
                           <td>{course.name}</td>
                           <td>{course.credits}</td>
-                          <td style={{ fontWeight: 'bold', color: 'var(--color-primary)' }}>{course.grade}</td>
+                          <td style={{ fontWeight: 'bold', color: 'var(--brand-text)' }}>{course.grade}</td>
                         </tr>
                       ))}
                     </tbody>

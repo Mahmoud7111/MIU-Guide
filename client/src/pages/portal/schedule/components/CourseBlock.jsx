@@ -30,6 +30,7 @@ const CourseBlock = ({
         top,
         height,
         background: course.color,
+        ...(course.color.includes('primary') && { color: 'var(--color-on-brand)' }),
       }}
       variants={fadeUp}
       whileHover={{ y: -2 }}

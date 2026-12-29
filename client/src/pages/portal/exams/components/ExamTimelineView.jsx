@@ -69,7 +69,7 @@ const ExamTimelineView = ({ exams, pastExams }) => {
                     <div style={{ fontSize: 'var(--text-xs)', marginTop: 'var(--space-1)' }}>
                       ⏱️ {formatDuration(exam.duration)}
                     </div>
-                    {isExamToday && <div style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--color-danger)' }}>TODAY 🎯</div>}
+                    {isExamToday && <div style={{ marginTop: 'var(--space-2)', fontSize: 'var(--text-xs)', fontWeight: 700, color: 'var(--danger-text)' }}>TODAY 🎯</div>}
                   </div>
                 ) : (
                   <div className={styles.timelineSpacer} />

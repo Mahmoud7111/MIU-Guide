@@ -82,9 +82,13 @@
   letter-spacing: -0.03em;
 }
 
+:global([data-theme="dark"]) .brandTitle {
+  background-image: linear-gradient(135deg, var(--brand-text) 0%, var(--danger-text) 100%);
+}
+
 .brandSubtitle {
   font-size: 0.75rem;
-  color: #64748b;
+  color: var(--color-text-muted);
   text-transform: uppercase;
   letter-spacing: 0.2em;
   font-weight: 700;
@@ -121,7 +125,7 @@
 }
 
 .searchIcon {
-  color: #64748b;
+  color: var(--color-text-muted);
 }
 
 /* Category Selection */
@@ -247,7 +251,7 @@
 
 .itemSubtitle {
   font-size: 0.8rem;
-  color: #64748b;
+  color: var(--color-text-muted);
 }
 
 /* Detail Panel */
@@ -378,7 +382,7 @@
 }
 
 .statIcon {
-  color: #8B0000;
+  color: var(--brand-text);
   font-size: 1.25rem;
 }
 
@@ -390,7 +394,7 @@
 
 .statLabel {
   font-size: 0.7rem;
-  color: #64748b;
+  color: var(--color-text-muted);
   text-transform: uppercase;
   font-weight: 700;
 }
@@ -497,7 +501,7 @@
 .menuGroupTitle {
   font-size: 0.8rem;
   font-weight: 800;
-  color: #8B0000;
+  color: var(--brand-text);
   text-transform: uppercase;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--color-border);
@@ -513,7 +517,7 @@
 
 .menuItemPrice {
   font-weight: 700;
-  color: #8B0000;
+  color: var(--brand-text);
 }
 
 /* Profile Styles */
@@ -592,6 +596,6 @@
     right: 24px;
     background: none;
     border: none;
-    color: #64748b;
+    color: var(--color-text-muted);
   }
 }

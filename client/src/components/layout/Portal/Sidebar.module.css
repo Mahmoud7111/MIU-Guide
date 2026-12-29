@@ -30,7 +30,7 @@
   padding: 0 var(--space-6);
   gap: var(--space-3);
   border-bottom: 1px solid var(--color-border);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .sidebarLogo {
@@ -163,7 +163,7 @@
 
 .actionBtn:hover {
   background-color: var(--color-bg);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .chevronRotated {
@@ -177,7 +177,7 @@
 }
 
 .logoutBtn:hover {
-  color: var(--color-danger);
+  color: var(--danger-text);
   background-color: color-mix(in srgb, var(--color-danger), transparent 92%);
 }
 

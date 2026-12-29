@@ -61,7 +61,7 @@ const ExamCountdown = ({ date, urgency = 'low' }) => {
             cy="50"
             r="45"
             fill="none"
-            stroke={urgency === 'critical' ? 'var(--color-danger)' : urgency === 'high' ? 'var(--color-warning)' : 'var(--color-primary)'}
+            stroke={urgency === 'critical' ? 'var(--color-danger)' : urgency === 'high' ? 'var(--color-warning)' : 'var(--brand-text)'}
             strokeWidth="2"
             strokeDasharray={circumference}
             initial={{ strokeDashoffset: circumference }}

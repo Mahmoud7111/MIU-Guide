@@ -3,6 +3,12 @@ import { useEffect, useState } from 'react';
 import Card from '@/components/ui/Card';
 import styles from './StatCard.module.css';
 
+/** Fill colors that need a lighter variant when used as text in dark mode. */
+const TEXT_COLORS = {
+  'var(--color-primary)': 'var(--brand-text)',
+  'var(--color-danger)': 'var(--danger-text)',
+};
+
 /**
  * Animated StatCard component for the dashboard with enhanced features.
  */
@@ -25,7 +31,7 @@ const StatCard = ({ icon, label, value, subtitle, color, trend, atRiskCount, bad
       onClick={onClick}
       style={{ cursor: onClick ? 'pointer' : 'default' }}
     >
-      <Card className={styles.card} style={{ '--stat-color': color }}>
+      <Card className={styles.card} style={{ '--stat-color': color, '--stat-text': TEXT_COLORS[color] || color }}>
         <div className={styles.header}>
           <div className={styles.iconWrapper}>
             <i data-feather={icon} className={styles.icon}></i>

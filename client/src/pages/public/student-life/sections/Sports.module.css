@@ -126,7 +126,7 @@
 .achievementsTitle {
   font-size: var(--text-2xl);
   font-weight: var(--font-bold);
-  color: var(--color-primary);
+  color: var(--brand-text);
   margin: 0;
 }
 
@@ -144,7 +144,7 @@
 
 .achievementYear {
   font-weight: var(--font-bold);
-  color: var(--color-primary);
+  color: var(--brand-text);
   font-size: var(--text-sm);
 }
 

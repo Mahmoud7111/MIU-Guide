@@ -35,7 +35,7 @@
   font-weight: 800;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   text-decoration: none;
   display: flex;
   align-items: center;
@@ -118,7 +118,7 @@
 }
 
 .cardLink:hover .newsTitle {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .excerpt {

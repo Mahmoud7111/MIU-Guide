@@ -50,7 +50,7 @@
 .categoryTitle {
   font-family: var(--font-heading);
   font-size: var(--text-3xl);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin: 0;
 }
 
@@ -81,7 +81,7 @@
 
 .programFaculty {
   font-size: var(--text-sm);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-weight: var(--font-medium);
   margin: 0;
   text-transform: uppercase;

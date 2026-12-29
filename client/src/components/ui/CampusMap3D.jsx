@@ -160,10 +160,10 @@ export default function CampusMap3D({
             }
           `}</style>
           <div style={{ textAlign: 'center' }}>
-            <p style={{ opacity: 0.9, fontSize: '1rem', fontWeight: 500, marginBottom: '0.25rem' }}>
+            <p style={{ color: '#FFFFFF', opacity: 0.9, fontSize: '1rem', fontWeight: 500, marginBottom: '0.25rem' }}>
               Initializing 3D Campus
             </p>
-            <p style={{ opacity: 0.5, fontSize: '0.75rem', letterSpacing: '0.05em', textTransform: 'uppercase' }}>
+            <p style={{ color: '#FFFFFF', opacity: 0.6, fontSize: '0.75rem', letterSpacing: '0.05em', textTransform: 'uppercase' }}>
               Loading model…
             </p>
           </div>

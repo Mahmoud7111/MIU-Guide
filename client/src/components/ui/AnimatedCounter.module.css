@@ -22,7 +22,7 @@
 
 .symbol {
   font-size: clamp(2rem, 4vw, 3rem);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin: 0 var(--space-1);
 }
 

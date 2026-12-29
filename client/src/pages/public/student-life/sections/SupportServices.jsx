@@ -116,7 +116,7 @@ export default function SupportServices() {
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
         >
-          <FiPhoneCall size={32} style={{ color: 'var(--color-primary)', marginBottom: 'var(--space-2)' }} />
+          <FiPhoneCall size={32} style={{ color: 'var(--brand-text)', marginBottom: 'var(--space-2)' }} />
           <h3 className={styles.ctaTitle}>Still need assistance?</h3>
           <p className={styles.ctaText}>
             Our central support team is available from 9:00 AM to 4:00 PM, Sunday through Thursday, to help guide you to the right resource.

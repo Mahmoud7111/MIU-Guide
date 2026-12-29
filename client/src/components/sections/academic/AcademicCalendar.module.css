@@ -28,7 +28,7 @@
 .termTitle {
   font-family: var(--font-heading);
   font-size: var(--text-3xl);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin: 0;
 }
 

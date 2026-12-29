@@ -88,7 +88,7 @@
 
 .iconBtn:hover {
   background-color: var(--color-bg);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .userProfile {

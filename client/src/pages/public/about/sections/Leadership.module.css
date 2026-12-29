@@ -122,7 +122,7 @@
 .roleLabel {
   font-size: var(--text-sm);
   font-weight: var(--font-bold);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   text-transform: uppercase;
   letter-spacing: 0.05em;
   margin: 0;

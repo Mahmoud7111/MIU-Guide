@@ -289,7 +289,7 @@
 }
 
 .closeBtn:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   background-color: var(--color-bg-secondary);
 }
 

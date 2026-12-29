@@ -52,7 +52,7 @@
 }
 
 .breadcrumbSep {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-size: 1rem;
 }
 
@@ -64,7 +64,7 @@
   font-family: var(--font-body);
   font-size: var(--text-xs);
   font-weight: var(--font-semi);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }

@@ -140,6 +140,11 @@
 	margin-bottom: var(--space-4);
 }
 
+:global([data-theme="dark"]) .kicker,
+:global([data-theme="dark"]) .sideNavTitle {
+	color: var(--brand-text);
+}
+
 .sideNavList {
 	display: flex;
 	flex-direction: column;
@@ -157,7 +162,7 @@
 
 .sideNavLink:hover {
 	background: rgba(139, 0, 0, 0.14);
-	color: var(--brand-primary);
+	color: var(--brand-text);
 }
 
 .sections {
@@ -228,7 +233,7 @@
 	padding: var(--space-3) var(--space-6);
 	border-radius: var(--radius-full);
 	border: 1px solid var(--brand-primary);
-	color: var(--brand-primary);
+	color: var(--brand-text);
 	font-weight: var(--font-semi);
 	transition: var(--transition-fast);
 }

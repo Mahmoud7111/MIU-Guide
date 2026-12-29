@@ -182,7 +182,7 @@
   cursor: pointer;
   overflow: hidden;
   font-size: var(--text-xs);
-  color: var(--color-text-inverse);
+  color: var(--color-on-accent);
   box-shadow: var(--shadow-card);
 }
 

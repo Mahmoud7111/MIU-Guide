@@ -37,7 +37,7 @@
 
 .active {
   background: var(--brand-primary);
-  color: var(--color-text-inverse);
+  color: var(--color-on-brand);
 }
 
 .contentArea {
@@ -228,7 +228,7 @@
 
 .chip:hover {
   border-color: var(--color-primary);
-  color: var(--color-primary);
+  color: var(--brand-text);
 }
 
 .deltaIndicator {
@@ -285,7 +285,7 @@
 }
 
 .deltaDown {
-  color: var(--color-danger);
+  color: var(--danger-text);
   border-color: var(--color-danger);
 }
 
@@ -444,7 +444,7 @@
 }
 
 .deleteButton {
-  color: var(--color-danger);
+  color: var(--danger-text);
   border-color: var(--color-danger);
 }
 

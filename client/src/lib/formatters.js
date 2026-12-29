@@ -113,16 +113,17 @@ export const formatAbsences = (attended, total) => {
 };
 
 /**
- * Returns the CSS custom-property name matching the attendance band.
+ * Returns the CSS custom-property name matching the attendance band,
+ * for use as a text color.
  * @param {number|null} percent
  * @returns {string} CSS variable name (without `var()`)
  */
 export const formatAttendanceColor = (percent) => {
-  if (percent == null) return '--color-danger';
+  if (percent == null) return '--danger-text';
   const p = Number(percent);
   if (p >= 85) return '--color-success';
   if (p >= 75) return '--color-warning';
-  return '--color-danger';
+  return '--danger-text';
 };
 
 // ─── GPA Formatters ──────────────────────────────────────────────────

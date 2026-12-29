@@ -107,6 +107,10 @@
   opacity: 0.35;
 }
 
+:global([data-theme="dark"]) .dayCellOther {
+  opacity: 0.5;
+}
+
 .dayCellToday .dayNumber {
   background: var(--color-primary);
   color: white;
@@ -265,7 +269,7 @@
   height: 24px;
   padding: 0 var(--space-2);
   border-radius: var(--radius-full);
-  color: white;
+  color: var(--color-on-accent);
   font-size: var(--text-xs);
   font-weight: 600;
 }
@@ -349,7 +353,7 @@
 }
 
 .filterChipActive {
-  color: white;
+  color: var(--color-on-accent);
   border-color: transparent;
 }
 

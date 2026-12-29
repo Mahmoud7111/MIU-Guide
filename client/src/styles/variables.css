@@ -9,6 +9,12 @@
   --brand-light: #A51C30;
   --brand-hover: #6B0000;
 
+  /* Text colors: use these for text, and --brand-primary / --color-danger for fills */
+  --brand-text: var(--brand-primary);
+  --danger-text: var(--color-danger);
+  --color-on-brand: #FFFFFF;  /* text on --brand-primary */
+  --color-on-accent: #FFFFFF; /* text on success / warning / danger / info fills */
+
   /* Light Mode Colors */
   --color-bg: #F5F5F5;
   --color-surface: #FFFFFF;
@@ -118,6 +124,13 @@
 /* -------------------------------------------------------------------------- */
 
 [data-theme="dark"] {
+  /* MIU red is too dark to read on dark surfaces */
+  --brand-text: #F47C8A;
+  --danger-text: #F87171;
+  --color-on-accent: #0B0B0B;
+  --btn-outlined-text: var(--brand-text);
+  --btn-outlined-border: var(--brand-text);
+
   --color-bg: #121212;
   --color-surface: #1E1E1E;
   --color-surface-dark: #2A2A2A;

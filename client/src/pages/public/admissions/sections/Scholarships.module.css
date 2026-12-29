@@ -57,7 +57,7 @@
 
 .iconWrapper {
   font-size: var(--text-2xl);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -88,7 +88,7 @@
 }
 
 .bullet {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-weight: bold;
   font-size: var(--text-lg);
   line-height: 1;
@@ -102,7 +102,7 @@
 }
 
 .highlight {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-weight: var(--font-semi);
 }
 

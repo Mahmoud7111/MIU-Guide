@@ -78,7 +78,7 @@
 }
 
 .closeBtn:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .body {

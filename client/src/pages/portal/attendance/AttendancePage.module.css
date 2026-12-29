@@ -73,7 +73,7 @@
 
 .tabActive {
   background: var(--color-primary);
-  color: var(--color-text-inverse);
+  color: var(--color-on-brand);
 }
 
 .statsRow {
@@ -297,7 +297,7 @@
 
 .projectedDanger {
   border-color: var(--color-danger);
-  color: var(--color-danger);
+  color: var(--danger-text);
 }
 
 .trendIndicator {
@@ -310,7 +310,7 @@
 }
 
 .trendDown {
-  color: var(--color-danger);
+  color: var(--danger-text);
 }
 
 .trendStable {

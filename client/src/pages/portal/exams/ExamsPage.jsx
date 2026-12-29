@@ -158,7 +158,7 @@ const ExamsPage = () => {
         thisWeekCount={upcomingExams.filter(e => new Date(e.date) >= now && new Date(e.date) <= weekFromNow).length}
         nextLabel={nextExam ? getRelativeLabel(nextExam.date) : ''}
         nextExam={nextExam}
-        urgencyColor={nextExam && getDaysUntil(nextExam.date) <= 3 ? 'var(--color-danger)' : 'inherit'}
+        urgencyColor={nextExam && getDaysUntil(nextExam.date) <= 3 ? 'var(--danger-text)' : 'inherit'}
       />
 
       <ExamFilterBar 

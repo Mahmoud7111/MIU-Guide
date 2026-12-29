@@ -43,6 +43,10 @@
 	font-weight: var(--font-semi);
 }
 
+:global([data-theme="dark"]) .eyebrow {
+	color: var(--brand-text);
+}
+
 .title {
 	margin-top: var(--space-3);
 	font-size: var(--text-4xl);
@@ -125,7 +129,7 @@
 	padding: var(--space-3) var(--space-6);
 	border-radius: var(--radius-full);
 	border: 1px solid var(--brand-primary);
-	color: var(--brand-primary);
+	color: var(--brand-text);
 	font-weight: var(--font-semi);
 	transition: var(--transition-fast);
 }
@@ -242,7 +246,7 @@
 .cardLink {
 	align-self: flex-start;
 	font-weight: var(--font-semi);
-	color: var(--brand-primary);
+	color: var(--brand-text);
 	background: transparent;
 	padding: 0;
 }

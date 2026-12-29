@@ -64,7 +64,7 @@
 .cardTitle {
   font-family: var(--font-heading);
   font-size: var(--text-2xl);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   margin: 0;
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -104,7 +104,7 @@
   content: '•';
   position: absolute;
   left: 0;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-size: var(--text-xl);
   line-height: 1;
   top: 2px;

@@ -4,7 +4,7 @@
   display: flex;
   align-items: center;
   background-color: var(--color-surface-dark);
-  color: var(--color-text-inverse);
+  color: var(--color-on-brand);
   overflow: hidden;
   background-size: cover;
   background-position: center;
@@ -49,7 +49,7 @@
   margin-bottom: var(--space-6);
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
-  color: color-mix(in srgb, var(--color-text-inverse), transparent 30%);
+  color: color-mix(in srgb, var(--color-on-brand), transparent 30%);
 }
 
 .crumb {
@@ -58,11 +58,11 @@
 }
 
 .crumb:hover {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .separator {
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .accentLine {
@@ -84,7 +84,7 @@
 .subtitle {
   font-family: var(--font-body);
   font-size: var(--text-xl);
-  color: color-mix(in srgb, var(--color-text-inverse), transparent 15%);
+  color: color-mix(in srgb, var(--color-on-brand), transparent 15%);
   max-width: 600px;
   margin-bottom: var(--space-8);
   line-height: 1.5;

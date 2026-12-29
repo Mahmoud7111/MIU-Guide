@@ -98,7 +98,7 @@
   font-family: var(--font-body);
   font-size: var(--text-sm);
   font-weight: var(--font-medium);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-bottom: var(--space-2);
@@ -166,7 +166,7 @@
   right: var(--space-3);
   background: none;
   border: none;
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-size: var(--text-sm);
   font-weight: var(--font-semi);
   cursor: pointer;
@@ -212,7 +212,7 @@
 }
 
 .registerLink {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   font-weight: var(--font-bold);
   text-decoration: none;
   margin-left: var(--space-1);
@@ -224,7 +224,7 @@
 
 .errorBanner {
   background-color: rgba(239, 68, 68, 0.1);
-  color: var(--color-danger);
+  color: var(--danger-text);
   padding: var(--space-4);
   border-radius: var(--radius-sm);
   margin-bottom: var(--space-6);

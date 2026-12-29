@@ -92,7 +92,7 @@
 
 .facultyChip:hover {
   border-color: var(--brand-primary);
-  color: var(--brand-primary);
+  color: var(--brand-text);
 }
 
 .activeChip {
@@ -140,7 +140,7 @@
   height: 56px;
   border-radius: var(--radius-full);
   background: color-mix(in srgb, var(--brand-primary), transparent 90%);
-  color: var(--brand-primary);
+  color: var(--brand-text);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -182,7 +182,7 @@
 }
 
 .detailIcon {
-  color: var(--brand-primary);
+  color: var(--brand-text);
   opacity: 0.8;
 }
 
